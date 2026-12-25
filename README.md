@@ -156,3 +156,7 @@ Project: Sensor Monitor (Simulated)
 Organization: SWYNEX Technologies
 Internship Domain: Embedded Systems
 Task: 1 – Define Interfaces
+
+# sensor-monitor-interface
+
+Standardized Virtual Sensor interface with Python Based data validation and testing .
