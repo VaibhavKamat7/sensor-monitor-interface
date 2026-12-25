@@ -1,0 +1,5 @@
+Test ID: T03
+Test Case: Constraint violation
+Expected: Unsupported sensor type
+Observed: Unsupported sensor type
+Result: PASS

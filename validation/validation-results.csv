@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Record accepted,Record accepted,PASS,evidence/T01.txt
+T02,Missing or empty input,Missing field: value,Missing field: value,PASS,evidence/T02.txt
+T03,Constraint violation,Unsupported sensor type,Unsupported sensor type,PASS,evidence/T03.txt
